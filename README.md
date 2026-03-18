@@ -21,10 +21,10 @@
 - Building open repositories to share reproducible workflows and future Shiny apps.  
 
 ## 🔗 Connect with Me
-- [LinkedIn]:(https://www.linkedin.com/in/elvis-akwasi-y-740b5a2bb/) 
-- [ORCID]:(https://orcid.org/0009-0007-5645-3454)    
+- [LinkedIn](https://www.linkedin.com/in/elvis-akwasi-y-740b5a2bb/) 
+- [ORCID](https://orcid.org/0009-0007-5645-3454)    
 - [GitHub Portfolio Repository](https://github.com/aeyeboah7/portfolio)  
 
 ---
 
-⭐ *I’m committed to advancing interdisciplinary research and building communities that connect healthcare, psychology, and computational sciences.*
+⭐ *I’m committed to advancing interdisciplinary research and building communities that connect healthcare, neuro-psychology, computational and informatics sciences.*
